@@ -3,7 +3,7 @@
 Signed Android builds of **TriggyApp**, a small app by [Mancubus Lab](https://mancubus-lab.com/)
 that forwards the SMS and app notifications you choose to your own Telegram chat, channel or topic.
 
-- Download: [latest release](https://github.com/mancubus-lab/triggy-releases/releases/latest)
+- Download: [latest release](https://github.com/mancubus-lab/app-triggy-releases/releases/latest)
 - About the app and how to install it: [mancubus-lab.com/triggy](https://mancubus-lab.com/triggy/)
 - Privacy policy: [mancubus-lab.com/triggy/privacy](https://mancubus-lab.com/triggy/privacy/)
 
